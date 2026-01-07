@@ -1,0 +1,148 @@
+index.html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perfil Ejecutivo | Carlos Andrés Salazar Saavedra</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: #f5f7fa;
+      color: #1f2933;
+      line-height: 1.6;
+    }
+    header {
+      background: #0f4c81;
+      color: #ffffff;
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    header h2 {
+      margin-top: 0.5rem;
+      font-weight: 400;
+      font-size: 1.1rem;
+    }
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 2rem 1.5rem;
+    }
+    section {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+    }
+    section h3 {
+      margin-top: 0;
+      color: #0f4c81;
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 0.5rem;
+    }
+    ul {
+      padding-left: 1.2rem;
+    }
+    li {
+      margin-bottom: 0.5rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.9rem;
+      color: #6b7280;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Carlos Andrés Salazar Saavedra</h1>
+  <h2>Aspiración: Gerente General | CEDENAR</h2>
+</header>
+
+<div class="container">
+
+  <section>
+    <h3>Perfil Ejecutivo</h3>
+    <p>
+      Doctor (PhD) de la <strong>Universidad Pontificia Bolivariana</strong>, Ingeniero Electrónico de la 
+      <strong>Universidad del Valle</strong>, Especialista en Telemática de la 
+      <strong>Universidad de los Andes</strong> y Magíster en Gestión de Telecomunicaciones de la 
+      <strong>Universidad ICESI</strong>. Cuenta con una trayectoria orientada a la dirección estratégica de 
+      empresas de servicios públicos de energía eléctrica, integrando conocimiento técnico, visión social 
+      y enfoque territorial.
+    </p>
+  </section>
+
+  <section>
+    <h3>Experiencia en el Sector Energético</h3>
+    <p>
+      Experiencia en la gestión operativa, técnica y administrativa del servicio de energía eléctrica en 
+      <strong>CEDENAR</strong>, con conocimiento directo de los territorios del Pacífico nariñense. Ha liderado 
+      procesos de análisis de información, seguimiento de indicadores, control de pérdidas y gestión de 
+      usuarios no formales, aportando a la toma de decisiones estratégicas.
+    </p>
+  </section>
+
+  <section>
+    <h3>Enfoque Territorial y Social</h3>
+    <p>
+      Mantiene un acercamiento permanente con los territorios del Pacífico, con énfasis en la 
+      <strong>reducción de la pobreza energética</strong> y en el fortalecimiento de la presencia institucional 
+      en zonas rurales y comunidades vulnerables. Promueve la energía eléctrica como un habilitador del 
+      desarrollo social y económico.
+    </p>
+  </section>
+
+  <section>
+    <h3>Calidad y Confiabilidad del Servicio</h3>
+    <p>
+      Ha impulsado acciones orientadas a la mejora de la <strong>calidad, continuidad y confiabilidad</strong> 
+      del servicio de energía eléctrica en territorios vulnerables del Pacífico, integrando criterios 
+      técnicos, sociales y financieros para garantizar un servicio digno, seguro y sostenible.
+    </p>
+  </section>
+
+  <section class="grid">
+    <div>
+      <h3>Experiencia Docente</h3>
+      <p>
+        Docente universitario en la <strong>Universidad de Nariño</strong>, con participación en la formación 
+        de talento humano en áreas de ingeniería, sistemas y tecnologías, fortaleciendo la articulación 
+        entre academia, sector energético y territorio.
+      </p>
+    </div>
+
+    <div>
+      <h3>Competencias Directivas</h3>
+      <ul>
+        <li>Dirección estratégica de empresas de servicios públicos</li>
+        <li>Planeación y toma de decisiones basada en datos</li>
+        <li>Gestión integral del servicio eléctrico</li>
+        <li>Reducción de pobreza energética</li>
+        <li>Liderazgo y desarrollo de talento humano</li>
+        <li>Articulación con comunidades y entes territoriales</li>
+      </ul>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  © 2026 · Perfil Ejecutivo – Carlos Andrés Salazar Saavedra
+</footer>
+
+</body>
+</html>
